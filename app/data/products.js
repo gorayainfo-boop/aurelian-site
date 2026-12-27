@@ -18,7 +18,7 @@ export const products = [
       "https://images.pexels.com/photos/5058216/pexels-photo-5058216.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/14525782/pexels-photo-14525782.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/28390683/pexels-photo-28390683.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/29298231/pexels-photo-29298231.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      "https://images.pexels.com/photos/5058216/pexels-photo-5058216.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "tags": [
       "dress watch",
@@ -48,11 +48,11 @@ export const products = [
     "strapType": "Leather strap",
     "movementType": "Automatic",
     "availability": "Low stock",
-    "image": "https://images.pexels.com/photos/37322602/pexels-photo-37322602.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    "hoverImage": "https://images.pexels.com/photos/10414975/pexels-photo-10414975.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "image": "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "hoverImage": "https://images.pexels.com/photos/19810831/pexels-photo-19810831.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "images": [
-      "https://images.pexels.com/photos/37322602/pexels-photo-37322602.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/10414975/pexels-photo-10414975.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/19810831/pexels-photo-19810831.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/28390683/pexels-photo-28390683.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
@@ -84,12 +84,12 @@ export const products = [
     "movementType": "Automatic",
     "availability": "Made to order",
     "image": "https://images.pexels.com/photos/14525782/pexels-photo-14525782.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    "hoverImage": "https://images.pexels.com/photos/29298231/pexels-photo-29298231.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "hoverImage": "https://images.pexels.com/photos/5058216/pexels-photo-5058216.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "images": [
       "https://images.pexels.com/photos/14525782/pexels-photo-14525782.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/29298231/pexels-photo-29298231.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/17023270/pexels-photo-17023270.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/10347090/pexels-photo-10347090.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      "https://images.pexels.com/photos/5058216/pexels-photo-5058216.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/5951322/pexels-photo-5951322.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "tags": [
       "dress watch",
@@ -119,13 +119,13 @@ export const products = [
     "strapType": "Leather strap",
     "movementType": "Automatic",
     "availability": "In stock",
-    "image": "https://images.pexels.com/photos/13009437/pexels-photo-13009437.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "image": "https://images.pexels.com/photos/18271276/pexels-photo-18271276.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "hoverImage": "https://images.pexels.com/photos/18271276/pexels-photo-18271276.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "images": [
       "https://images.pexels.com/photos/13009437/pexels-photo-13009437.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/18271276/pexels-photo-18271276.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/28390683/pexels-photo-28390683.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/9945473/pexels-photo-9945473.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      "https://images.pexels.com/photos/10557834/pexels-photo-10557834.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "tags": [
       "dress watch",
@@ -154,12 +154,12 @@ export const products = [
     "strapType": "Leather strap",
     "movementType": "Automatic",
     "availability": "In stock",
-    "image": "https://images.pexels.com/photos/10414975/pexels-photo-10414975.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "image": "https://images.pexels.com/photos/19810831/pexels-photo-19810831.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "hoverImage": "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "images": [
-      "https://images.pexels.com/photos/10414975/pexels-photo-10414975.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/19810831/pexels-photo-19810831.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/17023270/pexels-photo-17023270.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/5951322/pexels-photo-5951322.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/8347582/pexels-photo-8347582.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "tags": [
@@ -189,13 +189,13 @@ export const products = [
     "strapType": "Leather strap",
     "movementType": "Automatic",
     "availability": "Low stock",
-    "image": "https://images.pexels.com/photos/29298231/pexels-photo-29298231.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    "hoverImage": "https://images.pexels.com/photos/10347090/pexels-photo-10347090.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "image": "https://images.pexels.com/photos/5058216/pexels-photo-5058216.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "hoverImage": "https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "images": [
-      "https://images.pexels.com/photos/29298231/pexels-photo-29298231.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/10347090/pexels-photo-10347090.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/5058216/pexels-photo-5058216.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/28390781/pexels-photo-28390781.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/1697214/pexels-photo-1697214.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      "https://images.pexels.com/photos/14525782/pexels-photo-14525782.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "tags": [
       "dress watch",
@@ -231,7 +231,7 @@ export const products = [
       "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/8347582/pexels-photo-8347582.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/28390781/pexels-photo-28390781.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/9200228/pexels-photo-9200228.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "tags": [
       "dress watch",
@@ -261,11 +261,11 @@ export const products = [
     "movementType": "Automatic",
     "availability": "In stock",
     "image": "https://images.pexels.com/photos/8347582/pexels-photo-8347582.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    "hoverImage": "https://images.pexels.com/photos/9200228/pexels-photo-9200228.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "hoverImage": "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "images": [
       "https://images.pexels.com/photos/8347582/pexels-photo-8347582.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/9200228/pexels-photo-9200228.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/34943605/pexels-photo-34943605.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/18271276/pexels-photo-18271276.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/10345984/pexels-photo-10345984.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "tags": [
@@ -296,12 +296,12 @@ export const products = [
     "movementType": "Automatic",
     "availability": "In stock",
     "image": "https://images.pexels.com/photos/10557834/pexels-photo-10557834.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    "hoverImage": "https://images.pexels.com/photos/9945473/pexels-photo-9945473.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "hoverImage": "https://images.pexels.com/photos/10557834/pexels-photo-10557834.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "images": [
       "https://images.pexels.com/photos/10557834/pexels-photo-10557834.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/9945473/pexels-photo-9945473.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/10557834/pexels-photo-10557834.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/28390683/pexels-photo-28390683.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/28436130/pexels-photo-28436130.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      "https://images.pexels.com/photos/10419336/pexels-photo-10419336.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "tags": [
       "ladies watch",
@@ -330,12 +330,12 @@ export const products = [
     "strapType": "Leather strap",
     "movementType": "Automatic",
     "availability": "Low stock",
-    "image": "https://images.pexels.com/photos/9945473/pexels-photo-9945473.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    "hoverImage": "https://images.pexels.com/photos/28436130/pexels-photo-28436130.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "image": "https://images.pexels.com/photos/10557834/pexels-photo-10557834.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "hoverImage": "https://images.pexels.com/photos/10419336/pexels-photo-10419336.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "images": [
-      "https://images.pexels.com/photos/9945473/pexels-photo-9945473.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/28436130/pexels-photo-28436130.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/17023270/pexels-photo-17023270.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/10557834/pexels-photo-10557834.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/10419336/pexels-photo-10419336.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/5951322/pexels-photo-5951322.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/20155790/pexels-photo-20155790.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "tags": [
@@ -366,13 +366,13 @@ export const products = [
     "strapType": "Leather strap",
     "movementType": "Automatic",
     "availability": "Made to order",
-    "image": "https://images.pexels.com/photos/28436130/pexels-photo-28436130.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "image": "https://images.pexels.com/photos/10419336/pexels-photo-10419336.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "hoverImage": "https://images.pexels.com/photos/20155790/pexels-photo-20155790.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "images": [
-      "https://images.pexels.com/photos/28436130/pexels-photo-28436130.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/10419336/pexels-photo-10419336.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/20155790/pexels-photo-20155790.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/28390781/pexels-photo-28390781.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/9200228/pexels-photo-9200228.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "tags": [
       "ladies watch",
@@ -401,12 +401,12 @@ export const products = [
     "strapType": "Leather strap",
     "movementType": "Automatic",
     "availability": "In stock",
-    "image": "https://images.pexels.com/photos/20155790/pexels-photo-20155790.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    "hoverImage": "https://images.pexels.com/photos/9200228/pexels-photo-9200228.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "image": "https://images.pexels.com/photos/18271276/pexels-photo-18271276.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "hoverImage": "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "images": [
       "https://images.pexels.com/photos/20155790/pexels-photo-20155790.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/9200228/pexels-photo-9200228.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/34943605/pexels-photo-34943605.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/18271276/pexels-photo-18271276.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/10557834/pexels-photo-10557834.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "tags": [
@@ -436,13 +436,13 @@ export const products = [
     "strapType": "Metal bracelet",
     "movementType": "Automatic",
     "availability": "In stock",
-    "image": "https://images.pexels.com/photos/9200228/pexels-photo-9200228.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "image": "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "hoverImage": "https://images.pexels.com/photos/10557834/pexels-photo-10557834.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "images": [
-      "https://images.pexels.com/photos/9200228/pexels-photo-9200228.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/10557834/pexels-photo-10557834.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/28390683/pexels-photo-28390683.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/9945473/pexels-photo-9945473.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      "https://images.pexels.com/photos/10557834/pexels-photo-10557834.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "tags": [
       "ladies watch",
@@ -473,12 +473,12 @@ export const products = [
     "movementType": "Manual",
     "availability": "Low stock",
     "image": "https://images.pexels.com/photos/10557834/pexels-photo-10557834.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    "hoverImage": "https://images.pexels.com/photos/9945473/pexels-photo-9945473.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "hoverImage": "https://images.pexels.com/photos/10557834/pexels-photo-10557834.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "images": [
       "https://images.pexels.com/photos/10557834/pexels-photo-10557834.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/9945473/pexels-photo-9945473.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/17023270/pexels-photo-17023270.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/28436130/pexels-photo-28436130.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      "https://images.pexels.com/photos/10557834/pexels-photo-10557834.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/5951322/pexels-photo-5951322.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/10419336/pexels-photo-10419336.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "tags": [
       "ladies watch",
@@ -507,11 +507,11 @@ export const products = [
     "strapType": "Leather strap",
     "movementType": "Automatic",
     "availability": "Made to order",
-    "image": "https://images.pexels.com/photos/9945473/pexels-photo-9945473.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    "hoverImage": "https://images.pexels.com/photos/28436130/pexels-photo-28436130.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "image": "https://images.pexels.com/photos/10557834/pexels-photo-10557834.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "hoverImage": "https://images.pexels.com/photos/10419336/pexels-photo-10419336.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "images": [
-      "https://images.pexels.com/photos/9945473/pexels-photo-9945473.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/28436130/pexels-photo-28436130.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/10557834/pexels-photo-10557834.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/10419336/pexels-photo-10419336.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/28390781/pexels-photo-28390781.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/20155790/pexels-photo-20155790.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
@@ -542,11 +542,11 @@ export const products = [
     "strapType": "Metal bracelet",
     "movementType": "Automatic chronograph",
     "availability": "In stock",
-    "image": "https://images.pexels.com/photos/37322602/pexels-photo-37322602.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    "hoverImage": "https://images.pexels.com/photos/10414975/pexels-photo-10414975.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "image": "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "hoverImage": "https://images.pexels.com/photos/19810831/pexels-photo-19810831.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "images": [
-      "https://images.pexels.com/photos/37322602/pexels-photo-37322602.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/10414975/pexels-photo-10414975.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/19810831/pexels-photo-19810831.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/28390683/pexels-photo-28390683.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
@@ -584,7 +584,7 @@ export const products = [
       "https://images.pexels.com/photos/5058216/pexels-photo-5058216.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/14525782/pexels-photo-14525782.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/28390683/pexels-photo-28390683.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/29298231/pexels-photo-29298231.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      "https://images.pexels.com/photos/5058216/pexels-photo-5058216.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "tags": [
       "chronograph",
@@ -613,12 +613,12 @@ export const products = [
     "strapType": "Leather strap",
     "movementType": "Automatic chronograph",
     "availability": "Low stock",
-    "image": "https://images.pexels.com/photos/10414975/pexels-photo-10414975.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "image": "https://images.pexels.com/photos/19810831/pexels-photo-19810831.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "hoverImage": "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "images": [
-      "https://images.pexels.com/photos/10414975/pexels-photo-10414975.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/19810831/pexels-photo-19810831.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/17023270/pexels-photo-17023270.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/5951322/pexels-photo-5951322.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/8347582/pexels-photo-8347582.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "tags": [
@@ -649,13 +649,13 @@ export const products = [
     "strapType": "Metal bracelet",
     "movementType": "Automatic chronograph",
     "availability": "Made to order",
-    "image": "https://images.pexels.com/photos/35164843/pexels-photo-35164843.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    "hoverImage": "https://images.pexels.com/photos/34359805/pexels-photo-34359805.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "image": "https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "hoverImage": "https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "images": [
-      "https://images.pexels.com/photos/35164843/pexels-photo-35164843.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/34359805/pexels-photo-34359805.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/28390683/pexels-photo-28390683.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/5532419/pexels-photo-5532419.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      "https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "tags": [
       "chronograph",
@@ -685,12 +685,12 @@ export const products = [
     "movementType": "Automatic chronograph",
     "availability": "In stock",
     "image": "https://images.pexels.com/photos/14525782/pexels-photo-14525782.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    "hoverImage": "https://images.pexels.com/photos/29298231/pexels-photo-29298231.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "hoverImage": "https://images.pexels.com/photos/5058216/pexels-photo-5058216.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "images": [
       "https://images.pexels.com/photos/14525782/pexels-photo-14525782.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/29298231/pexels-photo-29298231.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/17023270/pexels-photo-17023270.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/10347090/pexels-photo-10347090.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      "https://images.pexels.com/photos/5058216/pexels-photo-5058216.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/5951322/pexels-photo-5951322.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "tags": [
       "chronograph",
@@ -725,7 +725,7 @@ export const products = [
       "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/8347582/pexels-photo-8347582.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/28390781/pexels-photo-28390781.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/9200228/pexels-photo-9200228.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "tags": [
       "chronograph",
@@ -754,13 +754,13 @@ export const products = [
     "strapType": "Leather strap",
     "movementType": "Automatic chronograph",
     "availability": "Low stock",
-    "image": "https://images.pexels.com/photos/13009437/pexels-photo-13009437.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "image": "https://images.pexels.com/photos/14525782/pexels-photo-14525782.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "hoverImage": "https://images.pexels.com/photos/18271276/pexels-photo-18271276.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "images": [
       "https://images.pexels.com/photos/13009437/pexels-photo-13009437.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/18271276/pexels-photo-18271276.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/28390683/pexels-photo-28390683.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/9945473/pexels-photo-9945473.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      "https://images.pexels.com/photos/10557834/pexels-photo-10557834.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "tags": [
       "chronograph",
@@ -790,13 +790,13 @@ export const products = [
     "strapType": "Rubber strap",
     "movementType": "Automatic",
     "availability": "Made to order",
-    "image": "https://images.pexels.com/photos/35164843/pexels-photo-35164843.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    "hoverImage": "https://images.pexels.com/photos/34359805/pexels-photo-34359805.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "image": "https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "hoverImage": "https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "images": [
-      "https://images.pexels.com/photos/35164843/pexels-photo-35164843.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/34359805/pexels-photo-34359805.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/28390683/pexels-photo-28390683.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/5532419/pexels-photo-5532419.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      "https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "tags": [
       "sport watch",
@@ -825,13 +825,13 @@ export const products = [
     "strapType": "Metal bracelet",
     "movementType": "Automatic",
     "availability": "In stock",
-    "image": "https://images.pexels.com/photos/34359805/pexels-photo-34359805.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    "hoverImage": "https://images.pexels.com/photos/5532419/pexels-photo-5532419.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "image": "https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "hoverImage": "https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "images": [
-      "https://images.pexels.com/photos/34359805/pexels-photo-34359805.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/5532419/pexels-photo-5532419.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/17023270/pexels-photo-17023270.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/30509139/pexels-photo-30509139.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      "https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/5951322/pexels-photo-5951322.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "tags": [
       "sport watch",
@@ -860,11 +860,11 @@ export const products = [
     "strapType": "Canvas strap",
     "movementType": "Automatic",
     "availability": "In stock",
-    "image": "https://images.pexels.com/photos/37322602/pexels-photo-37322602.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    "hoverImage": "https://images.pexels.com/photos/10414975/pexels-photo-10414975.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "image": "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "hoverImage": "https://images.pexels.com/photos/19810831/pexels-photo-19810831.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "images": [
-      "https://images.pexels.com/photos/37322602/pexels-photo-37322602.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/10414975/pexels-photo-10414975.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/19810831/pexels-photo-19810831.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/28390683/pexels-photo-28390683.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
@@ -895,12 +895,12 @@ export const products = [
     "strapType": "Rubber strap",
     "movementType": "Automatic",
     "availability": "Low stock",
-    "image": "https://images.pexels.com/photos/10414975/pexels-photo-10414975.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "image": "https://images.pexels.com/photos/19810831/pexels-photo-19810831.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "hoverImage": "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "images": [
-      "https://images.pexels.com/photos/10414975/pexels-photo-10414975.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/19810831/pexels-photo-19810831.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/17023270/pexels-photo-17023270.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/5951322/pexels-photo-5951322.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/8347582/pexels-photo-8347582.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "tags": [
@@ -937,7 +937,7 @@ export const products = [
       "https://images.pexels.com/photos/5058216/pexels-photo-5058216.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/14525782/pexels-photo-14525782.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/28390683/pexels-photo-28390683.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/29298231/pexels-photo-29298231.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      "https://images.pexels.com/photos/5058216/pexels-photo-5058216.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "tags": [
       "sport watch",
@@ -972,7 +972,7 @@ export const products = [
       "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/8347582/pexels-photo-8347582.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/28390781/pexels-photo-28390781.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/9200228/pexels-photo-9200228.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "tags": [
       "sport watch",
@@ -1002,11 +1002,11 @@ export const products = [
     "strapType": "Leather strap",
     "movementType": "Automatic",
     "availability": "In stock",
-    "image": "https://images.pexels.com/photos/13873889/pexels-photo-13873889.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    "hoverImage": "https://images.pexels.com/photos/277319/pexels-photo-277319.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "image": "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "hoverImage": "https://images.pexels.com/photos/13441414/pexels-photo-13441414.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "images": [
-      "https://images.pexels.com/photos/13873889/pexels-photo-13873889.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/277319/pexels-photo-277319.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/13441414/pexels-photo-13441414.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/28390683/pexels-photo-28390683.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/28390781/pexels-photo-28390781.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
@@ -1037,12 +1037,12 @@ export const products = [
     "strapType": "Leather strap",
     "movementType": "Automatic",
     "availability": "Low stock",
-    "image": "https://images.pexels.com/photos/277319/pexels-photo-277319.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "image": "https://images.pexels.com/photos/13441414/pexels-photo-13441414.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "hoverImage": "https://images.pexels.com/photos/28390781/pexels-photo-28390781.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "images": [
-      "https://images.pexels.com/photos/277319/pexels-photo-277319.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/13441414/pexels-photo-13441414.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/28390781/pexels-photo-28390781.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/17023270/pexels-photo-17023270.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/5951322/pexels-photo-5951322.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/29268628/pexels-photo-29268628.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "tags": [
@@ -1078,7 +1078,7 @@ export const products = [
       "https://images.pexels.com/photos/28390781/pexels-photo-28390781.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/29268628/pexels-photo-29268628.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/28390781/pexels-photo-28390781.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/34943605/pexels-photo-34943605.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      "https://images.pexels.com/photos/18271276/pexels-photo-18271276.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "tags": [
       "skeleton watch",
@@ -1109,12 +1109,12 @@ export const products = [
     "movementType": "Automatic",
     "availability": "In stock",
     "image": "https://images.pexels.com/photos/29268628/pexels-photo-29268628.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    "hoverImage": "https://images.pexels.com/photos/34943605/pexels-photo-34943605.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "hoverImage": "https://images.pexels.com/photos/18271276/pexels-photo-18271276.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "images": [
       "https://images.pexels.com/photos/29268628/pexels-photo-29268628.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/34943605/pexels-photo-34943605.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/34943605/pexels-photo-34943605.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/13873889/pexels-photo-13873889.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      "https://images.pexels.com/photos/18271276/pexels-photo-18271276.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/18271276/pexels-photo-18271276.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "tags": [
       "skeleton watch",
@@ -1143,13 +1143,13 @@ export const products = [
     "strapType": "Leather strap",
     "movementType": "Automatic",
     "availability": "In stock",
-    "image": "https://images.pexels.com/photos/34943605/pexels-photo-34943605.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    "hoverImage": "https://images.pexels.com/photos/13873889/pexels-photo-13873889.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "image": "https://images.pexels.com/photos/18271276/pexels-photo-18271276.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "hoverImage": "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "images": [
-      "https://images.pexels.com/photos/34943605/pexels-photo-34943605.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/13873889/pexels-photo-13873889.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/18271276/pexels-photo-18271276.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/28390683/pexels-photo-28390683.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/277319/pexels-photo-277319.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      "https://images.pexels.com/photos/13441414/pexels-photo-13441414.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "tags": [
       "skeleton watch",
@@ -1178,12 +1178,12 @@ export const products = [
     "strapType": "Leather strap",
     "movementType": "Automatic",
     "availability": "Low stock",
-    "image": "https://images.pexels.com/photos/13873889/pexels-photo-13873889.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    "hoverImage": "https://images.pexels.com/photos/277319/pexels-photo-277319.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "image": "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "hoverImage": "https://images.pexels.com/photos/13441414/pexels-photo-13441414.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "images": [
-      "https://images.pexels.com/photos/13873889/pexels-photo-13873889.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/277319/pexels-photo-277319.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/17023270/pexels-photo-17023270.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/13441414/pexels-photo-13441414.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/5951322/pexels-photo-5951322.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/28390781/pexels-photo-28390781.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "tags": [
@@ -1214,13 +1214,13 @@ export const products = [
     "strapType": "Leather strap",
     "movementType": "Manual",
     "availability": "Made to order",
-    "image": "https://images.pexels.com/photos/13009437/pexels-photo-13009437.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "image": "https://images.pexels.com/photos/14525782/pexels-photo-14525782.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "hoverImage": "https://images.pexels.com/photos/18271276/pexels-photo-18271276.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "images": [
       "https://images.pexels.com/photos/13009437/pexels-photo-13009437.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/18271276/pexels-photo-18271276.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/28390683/pexels-photo-28390683.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/9945473/pexels-photo-9945473.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      "https://images.pexels.com/photos/10557834/pexels-photo-10557834.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "tags": [
       "gold watch",
@@ -1249,11 +1249,11 @@ export const products = [
     "strapType": "Leather strap",
     "movementType": "Automatic",
     "availability": "In stock",
-    "image": "https://images.pexels.com/photos/37322602/pexels-photo-37322602.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    "hoverImage": "https://images.pexels.com/photos/10414975/pexels-photo-10414975.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "image": "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "hoverImage": "https://images.pexels.com/photos/19810831/pexels-photo-19810831.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "images": [
-      "https://images.pexels.com/photos/37322602/pexels-photo-37322602.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/10414975/pexels-photo-10414975.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/19810831/pexels-photo-19810831.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/28390683/pexels-photo-28390683.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
@@ -1290,7 +1290,7 @@ export const products = [
       "https://images.pexels.com/photos/5058216/pexels-photo-5058216.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/14525782/pexels-photo-14525782.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/28390683/pexels-photo-28390683.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/29298231/pexels-photo-29298231.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      "https://images.pexels.com/photos/5058216/pexels-photo-5058216.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "tags": [
       "gold watch",
@@ -1319,12 +1319,12 @@ export const products = [
     "strapType": "Leather strap",
     "movementType": "Automatic",
     "availability": "Low stock",
-    "image": "https://images.pexels.com/photos/10414975/pexels-photo-10414975.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "image": "https://images.pexels.com/photos/19810831/pexels-photo-19810831.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "hoverImage": "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "images": [
-      "https://images.pexels.com/photos/10414975/pexels-photo-10414975.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/19810831/pexels-photo-19810831.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/17023270/pexels-photo-17023270.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/5951322/pexels-photo-5951322.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/8347582/pexels-photo-8347582.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "tags": [
@@ -1360,7 +1360,7 @@ export const products = [
       "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/8347582/pexels-photo-8347582.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/28390781/pexels-photo-28390781.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/9200228/pexels-photo-9200228.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "tags": [
       "gold watch",
@@ -1391,12 +1391,12 @@ export const products = [
     "movementType": "Automatic",
     "availability": "In stock",
     "image": "https://images.pexels.com/photos/14525782/pexels-photo-14525782.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    "hoverImage": "https://images.pexels.com/photos/29298231/pexels-photo-29298231.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "hoverImage": "https://images.pexels.com/photos/5058216/pexels-photo-5058216.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "images": [
       "https://images.pexels.com/photos/14525782/pexels-photo-14525782.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/29298231/pexels-photo-29298231.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/17023270/pexels-photo-17023270.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/10347090/pexels-photo-10347090.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      "https://images.pexels.com/photos/5058216/pexels-photo-5058216.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/5951322/pexels-photo-5951322.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "tags": [
       "gold watch",
@@ -1425,11 +1425,11 @@ export const products = [
     "strapType": "Leather strap",
     "movementType": "Automatic",
     "availability": "In stock",
-    "image": "https://images.pexels.com/photos/37322602/pexels-photo-37322602.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    "hoverImage": "https://images.pexels.com/photos/10414975/pexels-photo-10414975.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "image": "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "hoverImage": "https://images.pexels.com/photos/19810831/pexels-photo-19810831.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "images": [
-      "https://images.pexels.com/photos/37322602/pexels-photo-37322602.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/10414975/pexels-photo-10414975.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/19810831/pexels-photo-19810831.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/28390683/pexels-photo-28390683.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
@@ -1461,13 +1461,13 @@ export const products = [
     "strapType": "Leather strap",
     "movementType": "Automatic",
     "availability": "Made to order",
-    "image": "https://images.pexels.com/photos/9200228/pexels-photo-9200228.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "image": "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "hoverImage": "https://images.pexels.com/photos/10345984/pexels-photo-10345984.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "images": [
-      "https://images.pexels.com/photos/9200228/pexels-photo-9200228.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/10345984/pexels-photo-10345984.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/28390683/pexels-photo-28390683.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/37322602/pexels-photo-37322602.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "tags": [
       "signature",
@@ -1497,13 +1497,13 @@ export const products = [
     "strapType": "Leather strap",
     "movementType": "Manual",
     "availability": "Low stock",
-    "image": "https://images.pexels.com/photos/35164843/pexels-photo-35164843.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    "hoverImage": "https://images.pexels.com/photos/34359805/pexels-photo-34359805.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "image": "https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "hoverImage": "https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "images": [
-      "https://images.pexels.com/photos/35164843/pexels-photo-35164843.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/34359805/pexels-photo-34359805.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/28390683/pexels-photo-28390683.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/5532419/pexels-photo-5532419.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      "https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "tags": [
       "limited edition",
@@ -1533,12 +1533,12 @@ export const products = [
     "strapType": "Leather strap",
     "movementType": "Automatic",
     "availability": "Made to order",
-    "image": "https://images.pexels.com/photos/10414975/pexels-photo-10414975.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "image": "https://images.pexels.com/photos/19810831/pexels-photo-19810831.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "hoverImage": "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "images": [
-      "https://images.pexels.com/photos/10414975/pexels-photo-10414975.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/19810831/pexels-photo-19810831.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/17023270/pexels-photo-17023270.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/5951322/pexels-photo-5951322.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/8347582/pexels-photo-8347582.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "tags": [
@@ -1569,13 +1569,13 @@ export const products = [
     "strapType": "Leather strap",
     "movementType": "Automatic",
     "availability": "In stock",
-    "image": "https://images.pexels.com/photos/13009437/pexels-photo-13009437.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "image": "https://images.pexels.com/photos/14525782/pexels-photo-14525782.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "hoverImage": "https://images.pexels.com/photos/18271276/pexels-photo-18271276.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "images": [
       "https://images.pexels.com/photos/13009437/pexels-photo-13009437.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/18271276/pexels-photo-18271276.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/28390683/pexels-photo-28390683.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/9945473/pexels-photo-9945473.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      "https://images.pexels.com/photos/10557834/pexels-photo-10557834.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "tags": [
       "limited edition",
@@ -1605,7 +1605,7 @@ export const products = [
     "strapType": "—",
     "movementType": "—",
     "availability": "In stock",
-    "image": "https://images.pexels.com/photos/13009437/pexels-photo-13009437.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "image": "https://images.pexels.com/photos/14525782/pexels-photo-14525782.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "hoverImage": "https://images.pexels.com/photos/28390683/pexels-photo-28390683.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "images": [
       "https://images.pexels.com/photos/13009437/pexels-photo-13009437.jpeg?auto=compress&cs=tinysrgb&w=1200",
@@ -1645,7 +1645,7 @@ export const products = [
     "images": [
       "https://images.pexels.com/photos/28390683/pexels-photo-28390683.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/28390781/pexels-photo-28390781.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/17023270/pexels-photo-17023270.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/5951322/pexels-photo-5951322.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/10557834/pexels-photo-10557834.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "tags": [
@@ -1715,7 +1715,7 @@ export const products = [
     "images": [
       "https://images.pexels.com/photos/10557834/pexels-photo-10557834.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/13009437/pexels-photo-13009437.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/34943605/pexels-photo-34943605.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/18271276/pexels-photo-18271276.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "https://images.pexels.com/photos/28390683/pexels-photo-28390683.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "tags": [

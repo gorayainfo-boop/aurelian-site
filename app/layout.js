@@ -54,7 +54,7 @@ export const metadata = {
       "Independent watchmaking shaped by precision, heritage and quiet elegance.",
     images: [
       {
-        url: "https://images.pexels.com/photos/13873889/pexels-photo-13873889.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200",
         alt: "Maison Aurelian skeleton mechanical watch",
       },
     ],
@@ -64,7 +64,7 @@ export const metadata = {
     title: "Maison Aurelian | Time, Refined.",
     description:
       "Independent watchmaking shaped by precision, heritage and quiet elegance.",
-    images: ["https://images.pexels.com/photos/13873889/pexels-photo-13873889.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    images: ["https://images.pexels.com/photos/8421804/pexels-photo-8421804.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
 
